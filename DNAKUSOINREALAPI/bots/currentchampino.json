@@ -1,0 +1,18 @@
+{
+  "z_score_entry": 1.5399071126939716,
+  "lookback_window": 20.119148185947402,
+  "stop_loss_pct": 0.011454568155423858,
+  "take_profit_pct": 0.001094274918963198,
+  "max_hold_time": 5938.0,
+  "leverage": 5.0,
+  "rsi_period": 21.0,
+  "rsi_threshold": 45.0,
+  "trend_ma_period": 832.4108022215679,
+  "order_type": "LIMIT",
+  "volatility_threshold": 0.0059151692096103175,
+  "volatility_lookback": 103.0,
+  "sl_move_multiplier": 0.6191570533872093,
+  "tp_move_multiplier": 0.1943865229407883,
+  "sl_dip_buffer_pct": 0.0002654104730914773,
+  "sl_time_move_pct": 0.000025889232977218815
+}

@@ -1,0 +1,21 @@
+{
+    "z_score_entry": 2.445974285927382,
+    "z_score_exit": 0.0,
+    "lookback_window": 53,
+    "stop_loss_pct": 0.02923670060880765,
+    "max_hold_time": 5308,
+    "leverage": 37.221396180707906,
+    "rsi_period": 11,
+    "rsi_threshold": 58.30245152762701,
+    "take_profit_pct": 0.0008651925995764182,
+    "trend_ma_period": 711,
+    "sl_move_multiplier": 0.6749252581394345,
+    "tp_move_multiplier": 0.07683376263228091,
+    "tp_enabled": 1,
+    "use_ma_filter": 1,
+    "dynamic_leverage": 1,
+    "confidence_multiplier": 1.7074063344077872,
+    "max_leverage_cap": 62.24757240829491,
+    "sl_time_move_pct": 8.133183410699856e-06,
+    "sl_dip_buffer_pct": 0.0006169808000385463
+}

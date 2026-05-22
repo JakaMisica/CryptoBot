@@ -1,0 +1,13 @@
+{
+    "z_score_entry": 0.05,
+    "z_score_exit": 0.0,
+    "lookback_window": 12,
+    "stop_loss_pct": 0.005,
+    "max_hold_time": 1200,
+    "leverage": 10,
+    "rsi_period": 10,
+    "rsi_threshold": 35.0,
+    "take_profit_pct": 0.01,
+    "trend_ma_period": 500,
+    "order_type": "LIMIT"
+}

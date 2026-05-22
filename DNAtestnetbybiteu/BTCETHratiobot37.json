@@ -1,0 +1,16 @@
+{
+    "z_score_entry": 1.195172369210613,
+    "z_score_exit": 0.0,
+    "lookback_window": 42,
+    "stop_loss_pct": 0.0793860835454794,
+    "max_hold_time": 985,
+    "leverage": 10.0,
+    "rsi_threshold": 11.472403543148085,
+    "take_profit_pct": 0.00156427574873052,
+    "trend_ma_period": 164,
+    "sl_move_multiplier": 0.6459866854799442,
+    "tp_move_multiplier": 0.427834432158468,
+    "tp_enabled": 1,
+    "use_ma_filter": 1,
+    "sl_dip_buffer_pct": 0.0005212089919467467
+}

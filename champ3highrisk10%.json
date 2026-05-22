@@ -1,0 +1,1 @@
+{"z_score_entry": 1.0063422168080067, "z_score_exit": 0.5997994889854767, "lookback_window": 10, "stop_loss_pct": 0.00132371053574263, "max_hold_time": 965, "order_type": "LIMIT", "leverage": 170.2207223026106, "confidence_multiplier": 4.379721243465484, "rsi_period": 8, "rsi_threshold": 39.616678135076015, "dynamic_leverage": 0}
